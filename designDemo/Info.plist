@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key><string>tgthr демо</string>
+    <key>CFBundleIdentifier</key><string>com.togetha.design-demo</string>
+    <key>CFBundleExecutable</key><string>TgthrDemo</string>
+    <key>CFBundleName</key><string>TgthrDemo</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>MinimumOSVersion</key><string>17.0</string>
+    <key>UIDeviceFamily</key><array><integer>1</integer></array>
+    <key>UILaunchScreen</key><dict/>
+    <key>UIAppFonts</key>
+    <array>
+        <string>Manrope-Regular.ttf</string>
+        <string>Manrope-Medium.ttf</string>
+        <string>Manrope-SemiBold.ttf</string>
+        <string>Manrope-Bold.ttf</string>
+        <string>Manrope-ExtraBold.ttf</string>
+        <string>Google-Sans-Mono-Medium.ttf</string>
+    </array>
+</dict>
+</plist>

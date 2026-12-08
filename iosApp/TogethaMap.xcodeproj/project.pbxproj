@@ -1,0 +1,468 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0000167F5BD0EDF4BF5A92EF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 16D2C8973D5CB8420775DB07 /* Assets.xcassets */; };
+		0112379BBE96F680EF374690 /* MapboxMaps in Frameworks */ = {isa = PBXBuildFile; productRef = BF4E2F9A06D35BFFE2E4CC50 /* MapboxMaps */; };
+		1BF636DD28538F184839D3E7 /* Manrope-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 129EEE7665916C6689322B38 /* Manrope-Bold.ttf */; };
+		2AEFD3D8AEAA59BBBF7D0982 /* togetha_logo.png in Resources */ = {isa = PBXBuildFile; fileRef = CBE7F96CCF71DE21208EF2B4 /* togetha_logo.png */; };
+		2C7F2554AC4F804F329154ED /* Google-Sans-Mono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0524A3ACC507EF467E8E78CB /* Google-Sans-Mono-Regular.ttf */; };
+		51D10249C8434169AD46F401 /* NativeAppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31ED521472037E19DA68199D /* NativeAppServices.swift */; };
+		5B03932EFA754F2B22BDBC8C /* NativeMapController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAEF6520D3EAFADB0A8BA4C1 /* NativeMapController.swift */; };
+		7DC1B428DB00D16430B90929 /* Manrope-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 127A5821F1907002DE91AC26 /* Manrope-Medium.ttf */; };
+		81A35422852FE1DAB8BD128F /* TogethaMapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB3450E6E33F5165AA7F106E /* TogethaMapApp.swift */; };
+		A768F8589C6B4C995340B03D /* Manrope-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A1AB80C83352AAABF73E00B5 /* Manrope-SemiBold.ttf */; };
+		AC8CF2FFB6A5CB9007B0F829 /* MapStyle.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F98DF089B106DB98CD8F50F /* MapStyle.json */; };
+		C04FA3C35D4A889F52179DEE /* Google-Sans-Mono-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8AC20854981DFEBE854DFE53 /* Google-Sans-Mono-Medium.ttf */; };
+		CB15FFEB3EA56C32DCB82617 /* Google-Sans-Mono-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 21620AFDDDFC1D0493B335E0 /* Google-Sans-Mono-SemiBold.ttf */; };
+		CD4F6B3FA2B957491446FA51 /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F35144719EE3D061834F6332 /* Manrope-Regular.ttf */; };
+		E7B60BB8A927D2FFFF05CF48 /* Google-Sans-Mono-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B1E89281C48B78CF2C29DE1F /* Google-Sans-Mono-Bold.ttf */; };
+		EBF23C9FE953D22A95E42A6A /* Manrope-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1EC211C9BBB1530172AA5BF0 /* Manrope-ExtraBold.ttf */; };
+		EEF1D041E9036CABC4AA7624 /* Manrope-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 860D79A46CF685DEFB61D824 /* Manrope-OFL.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0524A3ACC507EF467E8E78CB /* Google-Sans-Mono-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Google-Sans-Mono-Regular.ttf"; sourceTree = "<group>"; };
+		127A5821F1907002DE91AC26 /* Manrope-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Medium.ttf"; sourceTree = "<group>"; };
+		129EEE7665916C6689322B38 /* Manrope-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Bold.ttf"; sourceTree = "<group>"; };
+		16D2C8973D5CB8420775DB07 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1EC211C9BBB1530172AA5BF0 /* Manrope-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-ExtraBold.ttf"; sourceTree = "<group>"; };
+		1F98DF089B106DB98CD8F50F /* MapStyle.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = MapStyle.json; sourceTree = "<group>"; };
+		21620AFDDDFC1D0493B335E0 /* Google-Sans-Mono-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Google-Sans-Mono-SemiBold.ttf"; sourceTree = "<group>"; };
+		31ED521472037E19DA68199D /* NativeAppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAppServices.swift; sourceTree = "<group>"; };
+		77AC484330C2A7550024D531 /* route-xcode.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = "route-xcode.gpx"; path = "../../../Downloads/route-xcode.gpx"; sourceTree = "<group>"; };
+		860D79A46CF685DEFB61D824 /* Manrope-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Manrope-OFL.txt"; sourceTree = "<group>"; };
+		8AC20854981DFEBE854DFE53 /* Google-Sans-Mono-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Google-Sans-Mono-Medium.ttf"; sourceTree = "<group>"; };
+		A1AB80C83352AAABF73E00B5 /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-SemiBold.ttf"; sourceTree = "<group>"; };
+		B1E89281C48B78CF2C29DE1F /* Google-Sans-Mono-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Google-Sans-Mono-Bold.ttf"; sourceTree = "<group>"; };
+		BB3450E6E33F5165AA7F106E /* TogethaMapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TogethaMapApp.swift; sourceTree = "<group>"; };
+		CBE7F96CCF71DE21208EF2B4 /* togetha_logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = togetha_logo.png; sourceTree = "<group>"; };
+		D3067F3574DC1BCE773C8322 /* TogethaMap.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TogethaMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAEF6520D3EAFADB0A8BA4C1 /* NativeMapController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeMapController.swift; sourceTree = "<group>"; };
+		F35144719EE3D061834F6332 /* Manrope-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Regular.ttf"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B30BBC9EB817FBBE0A476B11 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0112379BBE96F680EF374690 /* MapboxMaps in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4F61B28F5007396F465E642A /* TogethaMap */ = {
+			isa = PBXGroup;
+			children = (
+				16D2C8973D5CB8420775DB07 /* Assets.xcassets */,
+				1F98DF089B106DB98CD8F50F /* MapStyle.json */,
+				31ED521472037E19DA68199D /* NativeAppServices.swift */,
+				DAEF6520D3EAFADB0A8BA4C1 /* NativeMapController.swift */,
+				CBE7F96CCF71DE21208EF2B4 /* togetha_logo.png */,
+				BB3450E6E33F5165AA7F106E /* TogethaMapApp.swift */,
+				B8C90E6725445C6692AFC827 /* Fonts */,
+			);
+			path = TogethaMap;
+			sourceTree = "<group>";
+		};
+		B8C90E6725445C6692AFC827 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				B1E89281C48B78CF2C29DE1F /* Google-Sans-Mono-Bold.ttf */,
+				8AC20854981DFEBE854DFE53 /* Google-Sans-Mono-Medium.ttf */,
+				0524A3ACC507EF467E8E78CB /* Google-Sans-Mono-Regular.ttf */,
+				21620AFDDDFC1D0493B335E0 /* Google-Sans-Mono-SemiBold.ttf */,
+				129EEE7665916C6689322B38 /* Manrope-Bold.ttf */,
+				1EC211C9BBB1530172AA5BF0 /* Manrope-ExtraBold.ttf */,
+				127A5821F1907002DE91AC26 /* Manrope-Medium.ttf */,
+				860D79A46CF685DEFB61D824 /* Manrope-OFL.txt */,
+				F35144719EE3D061834F6332 /* Manrope-Regular.ttf */,
+				A1AB80C83352AAABF73E00B5 /* Manrope-SemiBold.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		F34572943DC3F2B567AB8926 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3067F3574DC1BCE773C8322 /* TogethaMap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F58922E06297CEDAF0AB423F = {
+			isa = PBXGroup;
+			children = (
+				77AC484330C2A7550024D531 /* route-xcode.gpx */,
+				4F61B28F5007396F465E642A /* TogethaMap */,
+				F34572943DC3F2B567AB8926 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B9C5E78092DDCA3C21620356 /* TogethaMap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1CF917083373E4A4C541B29 /* Build configuration list for PBXNativeTarget "TogethaMap" */;
+			buildPhases = (
+				3D268A140F01CBB4B458C5D1 /* Build shared Kotlin framework */,
+				64B61F990E6CE8A90866961E /* Bundle Mapbox token */,
+				6E64F1EEDF684FC16AC08748 /* Sources */,
+				216A6179DB779BADFB49A6C9 /* Resources */,
+				B30BBC9EB817FBBE0A476B11 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TogethaMap;
+			packageProductDependencies = (
+				BF4E2F9A06D35BFFE2E4CC50 /* MapboxMaps */,
+			);
+			productName = TogethaMap;
+			productReference = D3067F3574DC1BCE773C8322 /* TogethaMap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B091902274163A5BE8329EC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = B0F753E10C72677335C8BB5A /* Build configuration list for PBXProject "TogethaMap" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F58922E06297CEDAF0AB423F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9A39D489EE5257E8E2D941CC /* XCRemoteSwiftPackageReference "mapbox-maps-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F34572943DC3F2B567AB8926 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B9C5E78092DDCA3C21620356 /* TogethaMap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		216A6179DB779BADFB49A6C9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000167F5BD0EDF4BF5A92EF /* Assets.xcassets in Resources */,
+				E7B60BB8A927D2FFFF05CF48 /* Google-Sans-Mono-Bold.ttf in Resources */,
+				C04FA3C35D4A889F52179DEE /* Google-Sans-Mono-Medium.ttf in Resources */,
+				2C7F2554AC4F804F329154ED /* Google-Sans-Mono-Regular.ttf in Resources */,
+				CB15FFEB3EA56C32DCB82617 /* Google-Sans-Mono-SemiBold.ttf in Resources */,
+				1BF636DD28538F184839D3E7 /* Manrope-Bold.ttf in Resources */,
+				EBF23C9FE953D22A95E42A6A /* Manrope-ExtraBold.ttf in Resources */,
+				7DC1B428DB00D16430B90929 /* Manrope-Medium.ttf in Resources */,
+				EEF1D041E9036CABC4AA7624 /* Manrope-OFL.txt in Resources */,
+				CD4F6B3FA2B957491446FA51 /* Manrope-Regular.ttf in Resources */,
+				A768F8589C6B4C995340B03D /* Manrope-SemiBold.ttf in Resources */,
+				AC8CF2FFB6A5CB9007B0F829 /* MapStyle.json in Resources */,
+				2AEFD3D8AEAA59BBBF7D0982 /* togetha_logo.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3D268A140F01CBB4B458C5D1 /* Build shared Kotlin framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build shared Kotlin framework";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$SRCROOT/..\"\nif [ -z \"${JAVA_HOME:-}\" ]; then\n  JAVA_HOME=\"$(/usr/libexec/java_home -v 17 2>/dev/null || true)\"\n  if [ -z \"$JAVA_HOME\" ]; then\n    for prefix in /opt/homebrew /usr/local; do\n      candidate=\"$prefix/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home\"\n      if [ -x \"$candidate/bin/java\" ]; then\n        JAVA_HOME=\"$candidate\"\n        break\n      fi\n    done\n  fi\n  export JAVA_HOME\nfi\n./gradlew :shared:embedAndSignAppleFrameworkForXcode\n";
+		};
+		64B61F990E6CE8A90866961E /* Bundle Mapbox token */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle Mapbox token";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "destination=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/MapboxAccessToken\"\nmkdir -p \"$(dirname \"$destination\")\"\nif [ -n \"${MAPBOX_PUBLIC_TOKEN:-}\" ]; then\n  printf '%s' \"$MAPBOX_PUBLIC_TOKEN\" > \"$destination\"\nelif [ -f \"$SRCROOT/../mapbox.token\" ]; then\n  cp \"$SRCROOT/../mapbox.token\" \"$destination\"\nelse\n  rm -f \"$destination\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E64F1EEDF684FC16AC08748 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51D10249C8434169AD46F401 /* NativeAppServices.swift in Sources */,
+				5B03932EFA754F2B22BDBC8C /* NativeMapController.swift in Sources */,
+				81A35422852FE1DAB8BD128F /* TogethaMapApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4990D0B9EE0D855142EF0F93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Shared,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.togetha.map;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TOGETHA_API_URL = "https://194-67-88-51.sslip.io";
+			};
+			name = Debug;
+		};
+		62F121FF87BE9DC3124C1C5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Shared,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.togetha.map;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TOGETHA_API_URL = "https://194-67-88-51.sslip.io";
+			};
+			name = Release;
+		};
+		671C6EBF7B04E57FC1B4FF09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A852C17565F3B040358D540B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B0F753E10C72677335C8BB5A /* Build configuration list for PBXProject "TogethaMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A852C17565F3B040358D540B /* Debug */,
+				671C6EBF7B04E57FC1B4FF09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B1CF917083373E4A4C541B29 /* Build configuration list for PBXNativeTarget "TogethaMap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4990D0B9EE0D855142EF0F93 /* Debug */,
+				62F121FF87BE9DC3124C1C5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9A39D489EE5257E8E2D941CC /* XCRemoteSwiftPackageReference "mapbox-maps-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mapbox/mapbox-maps-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 11.26.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BF4E2F9A06D35BFFE2E4CC50 /* MapboxMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9A39D489EE5257E8E2D941CC /* XCRemoteSwiftPackageReference "mapbox-maps-ios" */;
+			productName = MapboxMaps;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1B091902274163A5BE8329EC /* Project object */;
+}

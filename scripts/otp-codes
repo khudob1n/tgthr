@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+usage() {
+    printf 'usage: %s [--sudo] <ssh-host-or-user@host>\n' "${0##*/}"
+}
+
+if [[ "${1:-}" == "--help" || "${1:-}" == "-h" ]]; then
+    usage
+    exit 0
+fi
+
+journal="journalctl --unit=togetha-map.service --lines=0 --follow --output=cat --no-pager --grep='^Local code for challenge [A-Za-z0-9_-]+: [0-9]{6}$'"
+if [[ "${1:-}" == "--sudo" ]]; then
+    journal="sudo -n $journal"
+    shift
+fi
+if [[ $# != 1 || -z "$1" || "$1" == -* ]]; then
+    usage >&2
+    exit 2
+fi
+
+printf 'waiting for new test codes from %s (ctrl+c to stop)\n' "$1" >&2
+ssh -T -- "$1" "$journal" | awk '
+    /^Local code for challenge [A-Za-z0-9_-]+: [0-9][0-9][0-9][0-9][0-9][0-9]$/ {
+        print $NF
+        fflush()
+    }
+'

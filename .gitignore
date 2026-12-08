@@ -1,0 +1,33 @@
+# Local credentials and signing materials
+/.signing/
+/mapbox.token
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+
+# Local databases and caches
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+__pycache__/
+*.pyc
+
+# Build products and IDE state
+.gradle/
+.kotlin/
+build/
+DerivedData/
+local.properties
+xcuserdata/
+*.xcuserstate
+.DS_Store
+*.apk
+*.aab
+*.ipa
